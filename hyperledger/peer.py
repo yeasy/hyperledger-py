@@ -11,10 +11,6 @@ from google.protobuf import empty_pb2 as google_dot_protobuf_dot_empty__pb2
 2.create stub
 3.sendmessage
 
-Q:
-1.how to package a message
-2.how to send message to server
-3.how to receive response and analysis
 """
 
 def run():
