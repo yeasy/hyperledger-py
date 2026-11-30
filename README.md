@@ -1,17 +1,10 @@
 # hyperledger-py
 
-[![Build Status](https://travis-ci.org/yeasy/hyperledger-py.svg?branch=master)](https://travis-ci.org/yeasy/hyperledger-py)
-[![PyPI Version](http://img.shields.io/pypi/v/hyperledger.svg)](https://pypi.python.org/pypi/hyperledger)
+This repository preserves the Python client for Hyperledger Fabric v0.6. Development moved to [Hyperledger Fabric SDK for Python](https://github.com/hyperledger/fabric-sdk-py). Its [README](https://github.com/hyperledger/fabric-sdk-py#readme) describes support primarily for Fabric 1.4.x.
 
-**The project has been accepted by Hyperledger Community as [fabric-sdk-py](https://gerrit.hyperledger.org/r/#/admin/projects/fabric-sdk-py).**
+The original [REST branch](https://github.com/yeasy/hyperledger-py/tree/restful) and [gRPC branch](https://github.com/yeasy/hyperledger-py/tree/grpc) are available for historical reference.
 
-Python SDK for [Hyperledger fabric](https://github.com/hyperledger/fabric).
-
-Currently, we support two branches: 
-* [restful](https://github.com/yeasy/hyperledger-py/tree/restful)(Stable) : implementated based on restful APIs.
-* [grpc](https://github.com/yeasy/hyperledger-py/tree/grpc)(Under development): implementated based on grpc.
-
-This restful branch will follow the [Hyperledger API](https://github.com/hyperledger/fabric/tree/master/docs/API) to let users use those APIs by importing a simple python library. e.g.,
+The REST client called the [Fabric v0.6 API](https://github.com/hyperledger/fabric/tree/v0.6.1-preview/docs/API). For example:
 
 ```python
 >>> from hyperledger.client import Client
@@ -24,14 +17,15 @@ If you want a quick start with a hyperledger cluster without any local
 configuration and vagrant setup, please use this 
 [compose-file](https://github.com/yeasy/docker-compose-files#hyperledger).
 
-## Installation
-The stable version is always available on PyPi.
+## Historical installation
+
+The original REST client was published on PyPI as `hyperledger`.
 
 ```sh
 $ pip install hyperledger --upgrade
 ```
 
-The latest version is on [github](https://github.com/yeasy/hyperledger-py).
+To inspect the original source, clone this repository.
 ```sh
 $ git clone https://github.com/yeasy/hyperledger-py.git
 $ cd hyperledger-py
